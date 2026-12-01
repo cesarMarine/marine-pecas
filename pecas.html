@@ -1119,6 +1119,12 @@
             }
             #btn-olho { display: none !important; }
         }
+        .aviso-recesso { display:flex; align-items:flex-start; gap:14px; margin:0 0 22px; padding:18px 20px; background:#fff8e7; border:1px solid #ead59a; border-left:5px solid #d99a19; border-radius:12px; color:#493b1e; }
+        .aviso-recesso > i { flex:none; margin-top:3px; color:#9c680a; font-size:21px; }
+        .aviso-recesso p { margin:0; font-size:0.9rem; line-height:1.75; }
+        .aviso-recesso p + p { margin-top:8px; }
+        .aviso-recesso strong { color:#67460c; font-weight:700; }
+        @media(max-width:600px) { .aviso-recesso { padding:14px; gap:10px; margin-bottom:18px; } .aviso-recesso p { font-size:0.82rem; line-height:1.65; } .aviso-recesso > i { font-size:18px; } }
     </style>
 </head>
 <body>
@@ -1156,6 +1162,13 @@
     </header>
 
     <div class="container">
+        <aside class="aviso-recesso" role="note" aria-label="Aviso de recesso coletivo de fim de ano">
+            <i class="fas fa-calendar-days" aria-hidden="true"></i>
+            <div>
+                <p><strong>ATENÇÃO:</strong> Em razão do recesso coletivo de fim de ano, as solicitações recebidas após <strong>11/12/2026</strong>, bem como aquelas que ainda estiverem pendentes de confirmação ou pagamento nessa data, serão atendidas somente a partir de <strong>04/01/2027</strong>.</p>
+                <p>Agradecemos a compreensão.</p>
+            </div>
+        </aside>
 
         <!-- ===== BREADCRUMB ===== -->
         <div class="breadcrumb">
